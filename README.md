@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Saavi's SAP ABAP Practice Repository
 
 A beginner-friendly SAP ABAP practice repository prepared for your learning journey.
@@ -46,3 +47,7 @@ requires a different naming convention, use that instead.
 - Commit your progress to Git regularly if you use GitHub.
 
 Happy learning — one small ABAP program at a time!
+=======
+# sap-abap-practice
+ Excited to share my customized SAP ABAP Practice Repository!  It includes ABAP basics, variables, loops, conditions, internal tables, SQL, coding exercises, solutions, and important T-codes.
+>>>>>>> 2a11f83c7c6e756447bd0ff794f33dfc1fecca8e
