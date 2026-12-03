@@ -1,12 +1,13 @@
 # Saavi's ABAP Learning Log
-
-| Date | Exercise / Topic | Completed? | What I learned | Questions for trainer |
+| Date | Topic | Done? | What I learned | Questions |
 |---|---|---|---|---|
-| | Hello World | [ ] | | |
-| | Variables and calculations | [ ] | | |
-| | Conditions | [ ] | | |
-| | Loops | [ ] | | |
-| | Internal tables | [ ] | | |
-| | Selection screen | [ ] | | |
-| | Open SQL | [ ] | | |
-| | Messages | [ ] | | |
+| | Fundamentals and data types | [ ] | | |
+| | Conditions and loops | [ ] | | |
+| | Internal tables and work areas | [ ] | | |
+| | Open SQL and classical reports | [ ] | | |
+| | Modularization | [ ] | | |
+| | Dictionary objects | [ ] | | |
+| | ALV reports | [ ] | | |
+| | Function modules | [ ] | | |
+| | Debugging | [ ] | | |
+| | Object-oriented ABAP | [ ] | | |
